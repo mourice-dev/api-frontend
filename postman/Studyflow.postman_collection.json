@@ -5,7 +5,7 @@
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
   },
   "variable": [
-    { "key": "baseUrl", "value": "http://localhost:4000/api" },
+    { "key": "baseUrl", "value": "https://studyflow-backend-snowy.vercel.app/api" },
     { "key": "email", "value": "student@example.com" },
     { "key": "password", "value": "change-this-password" },
     { "key": "name", "value": "Studyflow Student" },
